@@ -25,6 +25,12 @@
       <!-- Section 3 -->
       <v-list-subheader class="sidebar-header">SITE</v-list-subheader>
 
+      
+<v-list-item :to="{ name: 'Resources' }" prepend-icon="mdi-database-outline">
+  <v-list-item-title>Resources</v-list-item-title>
+</v-list-item>   
+
+
       <v-list-item prepend-icon="mdi-cog-outline">
         <v-list-item-title>General</v-list-item-title>
       </v-list-item>
